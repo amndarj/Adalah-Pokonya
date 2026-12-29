@@ -1,1 +1,0 @@
-# Adalah-Pokonya
